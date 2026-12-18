@@ -406,3 +406,11 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   .direct { flex-direction: column; text-align: center; }
   .archive-head { padding-top: 120px; }
 }
+
+/* who I help strip */
+.who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.who { padding: 28px; border-radius: 22px; border: 1px solid var(--line); background: var(--glass); display: grid; gap: 10px; align-content: start; }
+.who h3 { font-size: 1.2rem; font-weight: 600; letter-spacing: -0.01em; }
+.who p { color: var(--muted); line-height: 1.6; }
+.hero-f h1 { max-width: 18ch; }
+@media (max-width: 720px) { .who-grid { grid-template-columns: 1fr; } .who { padding: 22px; } }
