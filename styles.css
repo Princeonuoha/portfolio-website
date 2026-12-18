@@ -507,3 +507,4 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   .work-card, .price { padding: 24px 20px; }
   .legal { padding-top: 110px; }
 }
+.foot-links { flex-wrap: wrap; gap: 8px 20px; }
