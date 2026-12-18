@@ -79,7 +79,7 @@ const io = new IntersectionObserver((entries) => {
 document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 
 // ---------- Active nav state ----------
-const navLinks = [...document.querySelectorAll('.nav-btn')];
+const navLinks = [...document.querySelectorAll('.nav-btn')].filter((a) => (a.getAttribute('href') || '').startsWith('#'));
 const sections = navLinks.map((a) => document.querySelector(a.getAttribute('href')));
 const navIO = new IntersectionObserver((entries) => {
   entries.forEach((e) => {
@@ -103,14 +103,17 @@ document.querySelectorAll('[data-flow]').forEach((diagram) => {
   diagram.addEventListener('mouseleave', () => diagram.querySelectorAll('.lit').forEach((n) => n.classList.remove('lit')));
 });
 
-// ---------- Quick contact panel ----------
+// ---------- Quick contact panel (only if present) ----------
 const chatBtn = document.getElementById('chatBtn');
 const chatPanel = document.getElementById('chatPanel');
-chatBtn.addEventListener('click', () => {
-  const open = chatPanel.hidden;
-  chatPanel.hidden = !open;
-  chatBtn.setAttribute('aria-expanded', String(open));
-});
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { chatPanel.hidden = true; chatBtn.setAttribute('aria-expanded', 'false'); } });
+if (chatBtn && chatPanel) {
+  chatBtn.addEventListener('click', () => {
+    const open = chatPanel.hidden;
+    chatPanel.hidden = !open;
+    chatBtn.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { chatPanel.hidden = true; chatBtn.setAttribute('aria-expanded', 'false'); } });
+}
 
-document.getElementById('year').textContent = new Date().getFullYear();
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
