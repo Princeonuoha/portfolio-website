@@ -3,24 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Prince Onuoha — DevOps Engineer</title>
-  <meta name="description" content="Prince Onuoha, DevOps Engineer in Berlin. I help run a 34-cluster AKS platform with GitLab CI, Helm and Argo CD, and build DevOps Drill and eth bot." />
+  <title>Prince Onuoha — From AI demo to production</title>
+  <meta name="description" content="Prince Onuoha, Berlin. I help teams take AI and cloud pilots into production that survives a security review and a 3 a.m. incident: four years of GenAI and OCI pre-sales at Oracle, plus hands-on production Kubernetes." />
   <link rel="canonical" href="https://www.princeonuoha.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.princeonuoha.com/" />
-  <meta property="og:title" content="Prince Onuoha — DevOps Engineer" />
-  <meta property="og:description" content="Keeping production Kubernetes boring, on purpose. Prince Onuoha, DevOps Engineer in Berlin. I help run a 34-cluster AKS platform with GitLab CI, Helm and Argo CD, and build DevOps Drill and eth bot." />
-  <meta property="og:image" content="https://www.princeonuoha.com/assets/prince.jpg" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:title" content="Prince Onuoha — From AI demo to production" />
+  <meta property="og:description" content="Prince Onuoha, Berlin. I help teams take AI and cloud pilots into production that survives a security review and a 3 a.m. incident: four years of GenAI and OCI pre-sales at Oracle, plus hands-on production Kubernetes." />
+  <meta property="og:image" content="https://www.princeonuoha.com/assets/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Prince Onuoha","jobTitle":"DevOps Engineer","url":"https://www.princeonuoha.com/","image":"https://www.princeonuoha.com/assets/prince.jpg","sameAs":["https://github.com/Princeonuoha","https://linkedin.com/in/princeonuoha"],"address":{"@type":"PostalAddress","addressLocality":"Berlin","addressCountry":"DE"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Prince Onuoha","jobTitle":"DevOps & Cloud Engineer","url":"https://www.princeonuoha.com/","image":"https://www.princeonuoha.com/assets/headshot.jpg","sameAs":["https://github.com/Princeonuoha","https://linkedin.com/in/princeonuoha"],"address":{"@type":"PostalAddress","addressLocality":"Berlin","addressCountry":"DE"}}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
   <script>
     try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -36,7 +38,7 @@
       <div class="nav-links mono">
         <a href="#work" class="nav-btn" aria-label="Projects"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg><span>projects</span></a>
         <a href="#stack" class="nav-btn" aria-label="Stack"><svg viewBox="0 0 24 24"><path d="m4 17 6-6-6-6M12 19h8"/></svg><span>stack</span></a>
-        <a href="#experience" class="nav-btn" aria-label="Experience"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>experience</span></a>
+        <a href="#about" class="nav-btn" aria-label="About"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>about</span></a>
         <a href="#credentials" class="nav-btn" aria-label="Credentials"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg><span>credentials</span></a>
       </div>
     <button class="theme-btn" id="themeBtn" aria-label="Toggle colour theme">
@@ -51,25 +53,23 @@
     <section id="home" class="hero">
       <div class="hero-left reveal">
         <p class="mono kicker">$ whoami</p>
-        <h1>DevOps &amp; Cloud<br/>Engineer</h1>
-        <p class="hero-loc mono">Berlin, Germany · EN / DE</p>
+        <h1>From AI demo<br/>to production.</h1>
+        <p class="hero-loc mono">Prince Onuoha · Berlin · EN / DE</p>
       </div>
 
       <div class="hero-right reveal">
         <p class="muted">Hi, I'm Prince</p>
-        <p class="lead">Keeping production Kubernetes boring, on purpose.</p>
+        <p class="lead">I help teams take AI and cloud pilots into production that survives a security review and a 3 a.m. incident.</p>
         <div class="hero-copy">
-          <p>At my current job, I help run a 34-cluster AKS platform across dev, test, QAS, and production using GitLab CI, Helm, and Argo CD.</p>
-          <p>Outside of work, I build <a href="#devops-drill">DevOps Drill</a> (a daily practice platform for DevOps engineers) and <a href="#eth-bot">eth bot</a> (a crypto trading research and testing bot built with Python, Docker, and the Binance API).</p>
+          <p>I spent four years at Oracle demoing OCI architectures and GenAI agents to public-sector and regulated buyers. In my current role, I help run a 34-cluster AKS platform across dev, test, QAS, and production.</p>
+          <p>Outside of work, I build <a href="#devops-drill">DevOps Drill</a> and <a href="#eth-bot">eth bot</a>.</p>
         </div>
         <div class="hero-actions">
-        <a class="building mono" href="https://www.devopsdrill.com" target="_blank" rel="noopener"><i></i>Now building DevOps Drill ↗</a>
+        <a class="link-btn" href="mailto:hello@princeonuoha.com">Get in touch</a>
+        <a class="see-eng mono" href="#work">See the engineering →</a>
         <div class="hero-links">
           <a href="https://linkedin.com/in/princeonuoha" target="_blank" rel="noopener" aria-label="LinkedIn">
             <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-          </a>
-          <a href="mailto:hello@princeonuoha.com" aria-label="Email">
-            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
           </a>
           <a href="assets/Prince-Onuoha-CV.pdf" download aria-label="Download CV (PDF)" title="Download CV (PDF)">
             <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></svg>
@@ -78,6 +78,35 @@
         </div>
       </div>
       <a href="#work" class="scroll-hint mono" aria-label="Scroll to projects">scroll ↓</a>
+    </section>
+
+    <!-- ===== Proof ===== -->
+    <section id="proof" class="section">
+      <header class="sec-head reveal">
+        <p class="mono kicker">~/proof</p>
+        <h2>Both sides of the table</h2>
+        <p class="muted">I've sold AI and cloud to cautious buyers, and I've kept production platforms running. So I've seen where pilots tend to stall.</p>
+      </header>
+      <div class="proof-grid">
+        <div class="proof-card reveal">
+          <h4 class="mono">enterprise pre-sales</h4>
+          <h3>4+ years at Oracle</h3>
+          <p>Live OCI architecture and GenAI agent demos for C-level and IT leaders in German public sector and regulated industries, in English and German.</p>
+          <p class="proof-foot mono">OCI 2025 Certified Generative AI Professional</p>
+        </div>
+        <div class="proof-card reveal">
+          <h4 class="mono">production devops</h4>
+          <h3>34-cluster AKS platform</h3>
+          <p>Part of the team running it across dev, test, QAS and production, with GitLab CI, Helm, Argo CD and Grafana, Loki and Tempo.</p>
+          <p class="proof-foot mono">LFS458 Kubernetes Administration</p>
+        </div>
+        <div class="proof-card reveal">
+          <h4 class="mono">built and run</h4>
+          <h3>DevOps Drill &amp; eth bot</h3>
+          <p>DevOps Drill: 90 lessons and 20 incident-replay labs, in early access. eth bot: 9 Docker services with monitoring, alerts and dashboards, on paper and demo accounts only.</p>
+          <p class="proof-foot mono"><a href="https://www.devopsdrill.com" target="_blank" rel="noopener">devopsdrill.com ↗</a></p>
+        </div>
+      </div>
     </section>
 
     <!-- ===== Projects ===== -->
@@ -216,11 +245,19 @@ deployment successfully rolled out
     </section>
 
     <!-- ===== Experience ===== -->
-    <section id="experience" class="section">
+    <section id="about" class="section">
       <header class="sec-head reveal">
-        <p class="mono kicker">~/experience</p>
-        <h2>Work history</h2>
+        <p class="mono kicker">~/about</p>
+        <h2>About</h2>
       </header>
+      <div class="about reveal">
+        <img class="about-photo" src="assets/headshot.jpg" alt="Prince Onuoha" width="160" height="160" loading="lazy" />
+        <div class="about-text">
+          <p>I'm Prince, a DevOps and cloud engineer in Berlin. I spent four years at Oracle as an account cloud engineer and technical consultant, designing OCI architectures and demoing GenAI agents to German public-sector and regulated organisations, in English and German.</p>
+          <p>Today I work hands-on in production Kubernetes, GitOps and observability, and I build DevOps Drill on the side. Before tech, I studied petroleum and gas engineering (B.Sc.) and process safety and environmental engineering (M.Sc.).</p>
+        </div>
+      </div>
+      <h3 id="experience" class="sub-head mono reveal">work history</h3>
       <ol class="timeline">
         <li class="reveal">
           <span class="when mono">Jun 2026 — Present</span>
@@ -333,6 +370,6 @@ deployment successfully rolled out
     </div>
   </div>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>

@@ -299,3 +299,30 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   .footer { padding: 24px 16px 90px; }
 }
 .points b, .project-text p b { color: var(--fg); font-weight: 600; }
+
+/* ---------- founder hero, proof, about ---------- */
+.hero-actions .link-btn { padding: 10px 20px; }
+.see-eng { font-size: .85rem; color: var(--muted); padding: 10px 4px; transition: color .2s; }
+.see-eng:hover { color: var(--accent); }
+.proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.proof-card {
+  display: flex; flex-direction: column; gap: 10px; padding: 28px; border-radius: 20px;
+  background: var(--glass); border: 1px solid var(--line); transition: border-color .25s, transform .25s;
+}
+.proof-card:hover { border-color: var(--accent); transform: translateY(-3px); }
+.proof-card h4 { font-size: .78rem; color: var(--accent); font-weight: 500; }
+.proof-card h3 { font-size: 1.4rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
+.proof-card p { color: var(--muted); font-size: .96rem; }
+.proof-card .proof-foot { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); font-size: .76rem; }
+.proof-foot a { color: var(--fg); }
+.proof-foot a:hover { color: var(--accent); }
+.about { display: grid; grid-template-columns: 160px 1fr; gap: 32px; align-items: start; max-width: 860px; margin-bottom: 64px; }
+.about-photo { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; border: 1px solid var(--line); }
+.about-text { display: grid; gap: 14px; color: var(--muted); font-size: 1.05rem; line-height: 1.65; }
+.sub-head { font-size: .8rem; color: var(--accent); font-weight: 500; margin-bottom: 28px; scroll-margin-top: 100px; }
+@media (max-width: 1080px) { .proof-grid { grid-template-columns: 1fr; } }
+@media (max-width: 720px) {
+  .about { grid-template-columns: 1fr; gap: 20px; }
+  .about-photo { width: 120px; height: 120px; }
+  .proof-card { padding: 22px; }
+}
