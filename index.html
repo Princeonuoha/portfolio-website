@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=10" />
   <script>
     try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -44,7 +44,8 @@
       <a href="#home" class="wordmark">Prince Onuoha<span class="dot" aria-hidden="true"></span></a>
       <div class="site-links">
         <a href="#services" class="nav-btn">Services</a>
-        <a href="#background" class="nav-btn">Background</a>
+        <a href="#work" class="nav-btn">Work</a>
+        <a href="#prices" class="nav-btn">Prices</a>
         <a href="#contact" class="nav-btn">Contact</a>
       </div>
       <button class="theme-btn" id="themeBtn" aria-label="Toggle colour theme">
@@ -62,6 +63,11 @@
       <div class="hero-ctas reveal">
         <a class="btn-primary" href="mailto:hello@princeonuoha.com?subject=Call">Book a call</a>
       </div>
+      <ul class="hero-notes reveal">
+        <li>You talk to me directly</li>
+        <li>English or German</li>
+        <li>All prices on the page</li>
+      </ul>
     </section>
 
     <section id="who" class="section who-sec">
@@ -103,6 +109,102 @@
       </div>
     </section>
 
+    <section id="work" class="section">
+      <header class="sec-head-f reveal">
+        <h2>Selected work</h2>
+        <p class="sec-sub">Live and ready to click.</p>
+      </header>
+      <div class="work-grid">
+        <a class="work-card reveal" href="https://essellence.com" target="_blank" rel="noopener">
+          <span class="work-type">Business website</span>
+          <h3>essellence.com</h3>
+          <p>Bookkeeping for skilled trade businesses.</p>
+          <span class="work-link">Visit ↗</span>
+        </a>
+        <a class="work-card reveal" href="https://devopsdrill.com" target="_blank" rel="noopener">
+          <span class="work-type">Web platform · my own product</span>
+          <h3>devopsdrill.com</h3>
+          <p>Daily DevOps practice with lessons, spaced review and in-browser labs.</p>
+          <span class="work-link">Visit ↗</span>
+        </a>
+        <a class="work-card reveal" href="https://clintononuoha.com" target="_blank" rel="noopener">
+          <span class="work-type">Portfolio website</span>
+          <h3>clintononuoha.com</h3>
+          <p>Portfolio for a front-end engineer and surveyor in Berlin.</p>
+          <span class="work-link">Visit ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <header class="sec-head-f reveal">
+        <h2>How it works</h2>
+        <p class="sec-sub">Four steps. Two of them are yours.</p>
+      </header>
+      <ol class="steps">
+        <li class="reveal"><span class="step-num">1</span><h3>Short call</h3><p>20 minutes by phone or video. Afterwards you get a written offer with every number in it.</p></li>
+        <li class="reveal"><span class="step-num">2</span><h3>Your input</h3><p>You tell me about your business once. Missing texts and images are part of the package.</p></li>
+        <li class="reveal"><span class="step-num">3</span><h3>Draft and feedback</h3><p>You see a first version and tell me what to change. One round of changes is always included.</p></li>
+        <li class="reveal"><span class="step-num">4</span><h3>Go live</h3><p>Your site goes online. From then on I take care of hosting, backups and changes.</p></li>
+      </ol>
+    </section>
+
+    <section id="prices" class="section">
+      <header class="sec-head-f reveal">
+        <h2>Website prices</h2>
+        <p class="sec-sub">A one-time setup, then a fixed monthly fee for domain, hosting, backups and changes.</p>
+      </header>
+      <div class="price-grid">
+        <article class="price reveal">
+          <h3>Starter</h3>
+          <p class="price-for">For personal brands and anyone who needs a proper address online.</p>
+          <p class="price-amount"><b>€29</b> / month</p>
+          <p class="price-setup">+ €390 one-time setup</p>
+          <ul>
+            <li>One-page site with up to 6 sections</li>
+            <li>Texts written, up to 8 images</li>
+            <li>Contact form</li>
+            <li>Google Business Profile</li>
+            <li>Domain, hosting, SSL, daily backup</li>
+            <li>1 change per month</li>
+          </ul>
+          <a class="btn-outline" href="mailto:hello@princeonuoha.com?subject=Starter%20website">Ask about Starter</a>
+        </article>
+        <article class="price featured reveal">
+          <span class="price-tag">Most chosen</span>
+          <h3>Business</h3>
+          <p class="price-for">For businesses that want inquiries and bookings through their website.</p>
+          <p class="price-amount"><b>€59</b> / month</p>
+          <p class="price-setup">+ €790 one-time setup</p>
+          <ul>
+            <li>Up to 5 pages</li>
+            <li>Everything in Starter</li>
+            <li>Online booking built in</li>
+            <li>Extended form with file upload</li>
+            <li>Local SEO basics</li>
+            <li>2 changes per month</li>
+          </ul>
+          <a class="btn-primary" href="mailto:hello@princeonuoha.com?subject=Business%20website">Ask about Business</a>
+        </article>
+        <article class="price reveal">
+          <h3>Growth</h3>
+          <p class="price-for">For businesses with several services, a blog or two languages.</p>
+          <p class="price-amount"><b>€99</b> / month</p>
+          <p class="price-setup">+ €1,490 one-time setup</p>
+          <ul>
+            <li>Up to 10 pages, including a blog</li>
+            <li>Everything in Business</li>
+            <li>Optional second language</li>
+            <li>Multi-step inquiry form</li>
+            <li>Short monthly report</li>
+            <li>4 changes per month</li>
+          </ul>
+          <a class="btn-outline" href="mailto:hello@princeonuoha.com?subject=Growth%20website">Ask about Growth</a>
+        </article>
+      </div>
+      <p class="price-note reveal">Minimum term 12 months from launch, then cancel monthly. Cloud, automation and audit work is quoted after a short call.</p>
+    </section>
+
     <section id="background" class="section">
       <header class="sec-head-f reveal">
         <h2>Background</h2>
@@ -123,8 +225,23 @@
       </div>
     </section>
 
+    <section id="faq" class="section">
+      <header class="sec-head-f reveal">
+        <h2>Questions</h2>
+      </header>
+      <div class="faq">
+        <details class="reveal"><summary>Who do I talk to when something comes up?</summary><p>Me. I build your site, look after it and answer your emails myself. No ticket system, no hotline.</p></details>
+        <details class="reveal"><summary>What does the first year cost in total?</summary><p>Setup plus twelve monthly fees. For Business that is €790 + 12 × €59 = €1,498.</p></details>
+        <details class="reveal"><summary>What happens after the first 12 months?</summary><p>Your plan continues month by month, and you can cancel with one month's notice.</p></details>
+        <details class="reveal"><summary>I don't have texts or good photos. Is that a problem?</summary><p>No. Every package includes written texts and images, so you only need to tell me about your business.</p></details>
+        <details class="reveal"><summary>Do you work in German?</summary><p>Yes. Calls, emails and website texts in English or German.</p></details>
+        <details class="reveal"><summary>I need more than a website. Can you help?</summary><p>Yes. Cloud setups, automation and technical reviews are priced per project. We start with a short call, then you get a fixed quote.</p></details>
+      </div>
+    </section>
+
     <section id="contact" class="section cta-f reveal">
       <h2>Have a system you need built, fixed, or reviewed?</h2>
+      <p class="cta-sub">Write me two or three sentences about what you do, and we'll find a time for a 20-minute call.</p>
       <a class="btn-primary" href="mailto:hello@princeonuoha.com">Get in touch</a>
       <div class="direct">
         <img src="assets/headshot.jpg" alt="Prince Onuoha" width="56" height="56" loading="lazy" />
@@ -135,7 +252,7 @@
 
   <footer class="footer">
     <span>© <span id="year">2026</span> Prince Onuoha</span>
-    <span class="foot-links"><a href="https://linkedin.com/in/princeonuoha" target="_blank" rel="noopener">LinkedIn</a><a href="/engineering/">Engineering archive →</a></span>
+    <span class="foot-links"><a href="https://linkedin.com/in/princeonuoha" target="_blank" rel="noopener">LinkedIn</a><a href="/impressum/">Impressum</a><a href="/engineering/">Engineering archive →</a></span>
   </footer>
 
   <script src="script.js?v=6"></script>
