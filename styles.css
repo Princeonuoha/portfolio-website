@@ -421,3 +421,16 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   .site-links .nav-btn:not(:last-child) { display: none; }
   .wordmark { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 }
+
+/* phones: tighter rhythm, tidy contact and footer */
+.nowrap { white-space: nowrap; }
+@media (max-width: 560px) {
+  body.home .section { padding-top: 72px; padding-bottom: 8px; }
+  body.home .hero-f { padding-bottom: 24px; }
+  .sec-head-f { margin-bottom: 24px; }
+  .svc-grid, .who-grid { gap: 12px; }
+  .cta-f { padding-top: 88px !important; padding-bottom: 64px; gap: 24px; }
+  .direct p { display: flex; flex-direction: column; gap: 4px; }
+  .direct .sep { display: none; }
+  body.home .footer { flex-direction: column; align-items: flex-start; gap: 10px; padding-bottom: 32px; }
+}
