@@ -414,3 +414,10 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .who p { color: var(--muted); line-height: 1.6; }
 .hero-f h1 { max-width: 18ch; }
 @media (max-width: 720px) { .who-grid { grid-template-columns: 1fr; } .who { padding: 22px; } }
+
+/* phones: keep the top bar inside the screen */
+@media (max-width: 560px) {
+  .site-nav { min-width: 0; }
+  .site-links .nav-btn:not(:last-child) { display: none; }
+  .wordmark { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+}
