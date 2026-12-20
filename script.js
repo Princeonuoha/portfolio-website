@@ -117,3 +117,24 @@ if (chatBtn && chatPanel) {
 
 const yearEl = document.getElementById('year');
 if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+// Language switch (homepage): elements carry German text in data-de
+(() => {
+  const btns = document.querySelectorAll('.lang-toggle [data-lang]');
+  if (!btns.length) return;
+  const els = document.querySelectorAll('[data-de]');
+  els.forEach(el => { el.dataset.en = el.innerHTML; });
+  const apply = (lang) => {
+    els.forEach(el => { el.innerHTML = lang === 'de' ? el.dataset.de : el.dataset.en; });
+    document.documentElement.lang = lang;
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+  };
+  let lang = null;
+  try { lang = localStorage.getItem('lang'); } catch (e) {}
+  if (!lang) lang = (navigator.language || '').toLowerCase().startsWith('de') ? 'de' : 'en';
+  if (lang === 'de') apply('de');
+  btns.forEach(b => b.addEventListener('click', () => {
+    apply(b.dataset.lang);
+    try { localStorage.setItem('lang', b.dataset.lang); } catch (e) {}
+  }));
+})();
