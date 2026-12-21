@@ -548,3 +548,35 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 }
 .lang-toggle button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
 .lang-toggle button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Language switch in the header */
+.nav-lang { flex: none; padding: 3px; border-radius: 10px; }
+.nav-lang button { padding: 6px 9px; font-size: .74rem; border-radius: 7px; }
+@media (max-width: 560px) {
+  .site-nav { gap: 4px; }
+  .nav-lang { padding: 0; background: none; border: 0; }
+  .nav-lang button[aria-pressed="true"] { display: none; }
+  .nav-lang button[aria-pressed="false"] {
+    width: 38px; height: 38px; padding: 0; border-radius: 10px; font-size: .74rem;
+    border: 1px solid var(--line); color: var(--fg);
+  }
+}
+
+/* Header hides while scrolling down, comes back on scroll up */
+.topbar { transition: transform .35s cubic-bezier(.2,.7,.2,1), opacity .35s; }
+.topbar.is-hidden { transform: translateY(calc(-100% - 24px)); opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .topbar { transition: opacity .2s; } }
+@media (max-width: 420px) {
+  .site-nav { gap: 2px; padding: 0 5px 0 12px; }
+  .nav-lang button[aria-pressed="false"], .site-nav .theme-btn { width: 32px; height: 32px; border-radius: 9px; }
+  .site-nav .theme-btn svg { width: 16px; height: 16px; }
+  body.home .site-links .nav-btn { padding: 8px 4px; font-size: .78rem; }
+  .wordmark .dot { display: none; }
+}
+@media (max-width: 350px) {
+  body.home .site-links .nav-btn { padding: 8px 3px; font-size: .74rem; }
+  .wordmark { font-size: .88rem; }
+}
+@media (max-width: 350px) {
+  html[lang="de"] body.home .site-links .nav-btn { padding: 8px 2px; font-size: .7rem; }
+}

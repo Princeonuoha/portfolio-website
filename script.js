@@ -138,3 +138,20 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
     try { localStorage.setItem('lang', b.dataset.lang); } catch (e) {}
   }));
 })();
+
+// Header: hide on scroll down, show on scroll up or near the top
+(() => {
+  const bar = document.querySelector('.topbar');
+  if (!bar) return;
+  let last = window.scrollY, ticking = false;
+  const update = () => {
+    const y = window.scrollY, d = y - last;
+    if (y < 80 || bar.contains(document.activeElement) && document.activeElement !== document.body) bar.classList.remove('is-hidden');
+    else if (d > 6) bar.classList.add('is-hidden');
+    else if (d < -6) bar.classList.remove('is-hidden');
+    if (Math.abs(d) > 6 || y < 80) last = y;
+    ticking = false;
+  };
+  window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  bar.addEventListener('focusin', () => bar.classList.remove('is-hidden'));
+})();
